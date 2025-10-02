@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="uk">
+<head>
+   <meta charset="utf-8">
+   <meta name="description" content="Лабораторна робота 4.2 — вертикальні рядки">
+   <title>Вертикальні біжучі рядки</title>
+</head>		
+<body background="..\image\fon.jpg" text="#000000">
+
+   <p align="center">
+   <br><br><br>
+
+   <!-- 1. Текст та рисунки у рядку коливаються -->
+   <marquee width="400" height="120" bgcolor="#ffcccc" behavior="alternate" direction="up">
+      <font color="#8b0000" face="Verdana" size="4"><b><i>
+         Перемога
+      </i></b></font>
+   </marquee>
+   <br><br>
+
+   <!-- 2. Послідовність рисунків знизу догори і з’являється знову -->
+   <marquee width="400" height="120" bgcolor="#ccffcc" direction="up" scrollamount="4">
+      <img src=" simpsons.gif" height="50">
+      <img src="simpsons.gif" height="50">
+      <img src="simpsons.gif" height="50">
+   </marquee>
+   <br><br>
+
+   <!-- 3. Послідовність рисунків згори до низу із зупинкою -->
+   <marquee width="400" height="120" bgcolor="#ccccff" direction="down" scrollamount="3" behavior="slide">
+      <img src=" homer.gif " height="50">
+      <img src=" homer.gif " height="50">
+   </marquee>
+   <br><br>
+
+   <!-- 4. Два рядки з різними режимами запізнення -->
+   <marquee width="400" height="120" bgcolor="#ffffcc" direction="up" scrollamount="2" scrolldelay="200">
+      <font color="#006400" face="Arial" size="4"><b>
+         Политех
+      </b></font>
+   </marquee>
+   <br><br>
+
+   <marquee width="400" height="120" bgcolor="#ffccff" direction="up" scrollamount="6" scrolldelay="50">
+      <font color="#4b0082" face="Tahoma" size="4"><i>
+         🥐🥐🥐🥐🥐
+      </i></font>
+   </marquee>
+
+   </p>
+</body>
+</html>
